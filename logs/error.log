@@ -1,0 +1,7 @@
+[2026-12-12 01:09:10] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'stat_db.id_sequences' doesn't exist in C:\xampp\htdocs\stat-ws101\includes\functions.php:44
+[2026-12-12 01:09:35] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'stat_db.id_sequences' doesn't exist in C:\xampp\htdocs\stat-ws101\includes\functions.php:44
+[2026-12-12 01:09:51] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'stat_db.id_sequences' doesn't exist in C:\xampp\htdocs\stat-ws101\includes\functions.php:44
+[2026-12-12 01:10:09] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'stat_db.id_sequences' doesn't exist in C:\xampp\htdocs\stat-ws101\includes\functions.php:44
+[2026-12-12 01:10:13] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'stat_db.id_sequences' doesn't exist in C:\xampp\htdocs\stat-ws101\includes\functions.php:44
+[2026-12-12 01:10:16] SQLSTATE[42S02]: Base table or view not found: 1146 Table 'stat_db.id_sequences' doesn't exist in C:\xampp\htdocs\stat-ws101\includes\functions.php:44
+[2026-12-12 01:16:24] SQLSTATE[23000]: Integrity constraint violation: 1452 Cannot add or update a child row: a foreign key constraint fails (`stat_db`.`subjects`, CONSTRAINT `fk_subject_user` FOREIGN KEY (`user_id`) REFERENCES `users` (`id`) ON DELETE CASCADE) in C:\xampp\htdocs\stat-ws101\pages\subjects\index.php:120
